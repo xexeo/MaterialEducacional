@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 96" width="1040" height="192" role="img" aria-label="MaterialEducacional">
+  <title>MaterialEducacional</title>
+  <g transform="translate(8, 12)"><rect x="4" y="8" width="64" height="56" rx="10" fill="#1B4332"/><path d="M16 20 h17 c3 0 5 2 5 5 v28 c-2-2-5-3-9-3 H16 Z" fill="#FDE68A"/><path d="M56 20 H39 c-3 0-5 2-5 5 v28 c2-2 5-3 9-3 H56 Z" fill="#6EE7B7"/><circle cx="36" cy="18" r="5" fill="#D97706"/></g>
+  <text x="98" y="58" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.0">
+    <tspan fill="#1B4332">Material</tspan><tspan fill="#D97706">Educacional</tspan>
+  </text>
+  <text x="100" y="80" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#5A6B7C">LIVROS, GUIAS E TEXTOS ABERTOS · GERALDO XEXÉO</text>
+</svg>
